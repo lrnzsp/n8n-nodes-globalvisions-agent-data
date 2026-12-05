@@ -1,0 +1,54 @@
+{
+  "name": "n8n-nodes-globalvisions-agent-data",
+  "version": "1.0.0",
+  "description": "n8n Community Node for Global Visions Agent Data APIs: Polymarket arbitrage spreads, DeFiLlama yields, EU TED tenders, SEC EDGAR filings, CVE/OSV intel, USGS triggers, ECB FX, and AI Agent Readiness audits.",
+  "keywords": [
+    "n8n-community-node-package",
+    "n8n",
+    "polymarket",
+    "defi",
+    "eu-ted",
+    "sec-edgar",
+    "eu-ai-act",
+    "llms-txt",
+    "cve",
+    "osv",
+    "globalvisions"
+  ],
+  "license": "MIT",
+  "homepage": "https://globalvisions.it/agent-data/",
+  "author": {
+    "name": "Global Visions OÜ",
+    "email": "hello@globalvisions.it",
+    "url": "https://globalvisions.it"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lrnzsp/n8n-nodes-globalvisions-agent-data.git"
+  },
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node test/node.test.mjs"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": [
+      "dist/credentials/GlobalVisionsApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/GlobalVisionsAgentData/GlobalVisionsAgentData.node.js"
+    ]
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
