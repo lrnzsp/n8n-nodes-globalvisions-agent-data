@@ -19,5 +19,14 @@ Trigger automated workflows from live institutional & AI-native data feeds with 
 2. Click **Install** and enter `n8n-nodes-globalvisions-agent-data`.
 3. Add the **Global Visions Agent Data** node to any workflow. Free previews & AI Readiness audits work immediately; get an All-Access API Key starting from **€0.99** at [globalvisions.it/agent-data](https://globalvisions.it/agent-data/).
 
+## Hosted Pay-Per-Event Actors on Apify Store
+
+Already using the official **Apify** node in n8n? Trigger our 5 hosted Pay-Per-Event Actors directly via **[apify.com/lrnz](https://apify.com/lrnz)** without managing a separate API key:
+- **EU TED Tenders Intelligence (`$0.01/event`):** https://apify.com/lrnz/aoe-eu-ted-tenders-intelligence
+- **Polymarket Mispricing Scanner (`$0.01/event`):** https://apify.com/lrnz/globalvisions-polymarket-mispricing-scanner
+- **AI Agent Readiness & GEO Auditor (`$0.05/event`):** https://apify.com/lrnz/ai-agent-readiness-geo-auditor
+- **EU AI Act Article 50 Classifier (`$0.05/event`):** https://apify.com/lrnz/eu-ai-act-article-50-classifier
+- **EU CRA SBOM & CVE Auditor (`$0.05/event`):** https://apify.com/lrnz/eu-cra-sbom-cve-auditor
+
 ## License
 MIT © Global Visions OÜ
